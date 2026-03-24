@@ -1,0 +1,8 @@
+C:\Users\tanak\source\repos\TennisTournamentAPIs\obj\Debug\net8.0\TennisTournamentAPIs.csproj.AssemblyReference.cache
+C:\Users\tanak\source\repos\TennisTournamentAPIs\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\tanak\source\repos\TennisTournamentAPIs\obj\Debug\net8.0\TennisTournamentAPIs.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\tanak\source\repos\TennisTournamentAPIs\obj\Debug\net8.0\TennisTournamentAPIs.AssemblyInfoInputs.cache
+C:\Users\tanak\source\repos\TennisTournamentAPIs\obj\Debug\net8.0\TennisTournamentAPIs.AssemblyInfo.cs
+C:\Users\tanak\source\repos\TennisTournamentAPIs\obj\Debug\net8.0\TennisTournamentAPIs.csproj.CoreCompileInputs.cache
+C:\Users\tanak\source\repos\TennisTournamentAPIs\obj\Debug\net8.0\TennisTournamentAPIs.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\tanak\source\repos\TennisTournamentAPIs\obj\Debug\net8.0\TennisTournamentAPIs.MvcApplicationPartsAssemblyInfo.cache
